@@ -1,0 +1,14 @@
+department,total_count,terminated_count,termination_rate
+Auditing,50,10,0.2000
+Legal,299,51,0.1706
+Training,1622,229,0.1412
+Support,903,125,0.1384
+Sales,1745,235,0.1347
+"Human Resources",1727,231,0.1338
+Engineering,6387,847,0.1326
+"Research and Development",1032,136,0.1318
+Accounting,3192,418,0.1310
+"Product Management",623,81,0.1300
+Services,1618,209,0.1292
+"Business Development",1569,182,0.1160
+Marketing,480,53,0.1104
